@@ -44,7 +44,7 @@ Date,IsTradingDay,HolidayName
 2026-11-19,True,
 2026-11-18,True,
 2026-11-17,True,
-2026-11-16,True,
+2026-11-16,False,Chhath Parva
 2026-11-15,False,Chhath Parva
 2026-11-14,False,Weekend
 2026-11-13,False,Weekend
